@@ -13,5 +13,7 @@ We are inherently limited by the supplier wants and needs in order to make susta
 
 It is imperative that the solution come from people taking pride in their work and understanding the potential implications of their failures. This course, for instance, is an initial step in the right direction, by teaching future engineers that their "shortcuts" or seeming small overlooked details can lead to situations like that of Boeing. When it comes to engineering, human lives can be at stake in many circumstances, or otherwise at a minimum, it impacts quality of life. Our work is not trivial, and contributing products that people rely on requires full consideration, devotion and focus. Assumptions such as "someone else will handle this" or "it really shouldnt be a problem and takes too much work to fix" can lead to critical failures, though are easy to fall subject to when high pressure is applied by supervisors or other involved, high up parties. Social shame, corporate pressure, and work-based desperation cannot be prioritized over safety and design completeness. Morality and due dilligence must always be prioritized when customers rely on your product's full functionality, in order to circumvent the failures we analyzed in the course. Engineering is not, and must never be viewed as trivial.
 
+Theresa Franklin, TJF97. Thank you.
+
 
 ---
