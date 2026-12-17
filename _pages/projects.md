@@ -4,20 +4,9 @@ title: Theresa Franklin - 4272
 permalink: /4272/
 ---
 
-## 3780 Mechatronics Competition
+## 4272n Final
 
-<!-- <center>
-  <iframe
-    width="560"
-    height="315"
-    src="https://www.youtube.com/embed/sJ50fItfoO8"
-    title="
-Group Yoyo Fluid Mechanical Dissection"
-    frameborder="0"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
-</center> -->
+
 
 Project Overview
 
